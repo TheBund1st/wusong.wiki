@@ -4,6 +4,5 @@
 * 领域
   * 流水
     * [订单](https://github.com/TheBund1st/wusong/wiki/%E8%AE%A2%E5%8D%95)
-    * [付款]()
   * 规则
     * [确认成单规格](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95%E8%A7%84%E6%A0%BC)
