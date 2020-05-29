@@ -1,12 +1,12 @@
 * [概述](https://github.com/TheBund1st/wusong/wiki)
 * 能力
   * [结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
-* 领域
+* 运行域
   * 流水
     * [订单](https://github.com/TheBund1st/wusong/wiki/%E8%AE%A2%E5%8D%95)
   * 规则
     * [确认成单规格](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95%E8%A7%84%E6%A0%BC)
-* 配置
+* 配置域
   * 选择计价器
   * 启用商品库存预约
   * 启用服务库存预约
