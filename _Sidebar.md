@@ -1,7 +1,7 @@
 * [概述](https://github.com/TheBund1st/wusong/wiki)
 * 活动
   * [结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
-* 领域
+* 业务运行模型
   * 流水
     * [订单](https://github.com/TheBund1st/wusong/wiki/%E8%AE%A2%E5%8D%95)
   * 参与方
@@ -12,7 +12,7 @@
     * 商品
     * 服务
     * 优惠券
-* 配置
+* 业务配置模型
   * 选择计价器
   * 启用商品库存预约
   * 启用服务库存预约
