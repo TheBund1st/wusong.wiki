@@ -1,20 +1,27 @@
 * [概述](https://github.com/TheBund1st/wusong/wiki)
-* 活动
+* 业务能力
   * [结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
-* 业务运行模型
-  * 流水
-    * [订单](https://github.com/TheBund1st/wusong/wiki/%E8%AE%A2%E5%8D%95)
-  * 参与方
-    * 买方
-    * 卖方
-    * 渠道
-  * 实体
-    * 商品
-    * 服务
-    * 优惠券
-* 业务配置项
-  * 选择计价器
-  * 启用商品库存预约
-  * 启用服务库存预约
-  * 启用自动取消逾期付款订单
-  * 选择[确认成单规格](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95%E8%A7%84%E6%A0%BC)
+* 领域模型
+  * 运行域
+    * 流水
+      * [订单](https://github.com/TheBund1st/wusong/wiki/%E8%AE%A2%E5%8D%95)
+    * 参与方
+      * 买方
+      * 卖方
+      * 渠道
+    * 实体
+      * 商品
+      * 服务
+      * 优惠券
+    * 规格
+      * 计价器
+      * [确认成单规格](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95%E8%A7%84%E6%A0%BC)
+    * 副作用
+      * 商品库存预约
+      * 服务库存预约
+  * 配置域
+    * 选择计价器
+    * 启用商品库存预约
+    * 启用服务库存预约
+    * 启用自动取消逾期付款订单
+    * 选择[确认成单规格](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95%E8%A7%84%E6%A0%BC)
