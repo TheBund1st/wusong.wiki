@@ -1,6 +1,9 @@
 * [概述](https://github.com/TheBund1st/wusong/wiki)
 * 业务能力
   * [结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
+    * [下单](https://github.com/TheBund1st/wusong/wiki/%E4%B8%8B%E5%8D%95)   
+    * [付款](https://github.com/TheBund1st/wusong/wiki/%E4%BB%98%E6%AC%BE)
+    * [取消结账](https://github.com/TheBund1st/wusong/wiki/%E5%8F%96%E6%B6%88%E7%BB%93%E8%B4%A6)
 * 领域模型
   * 运行域
     * 流水
