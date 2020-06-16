@@ -1,6 +1,6 @@
 * [概述](https://github.com/TheBund1st/wusong/wiki)
 * 业务能力
-  * [结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
+  * [线上结账](https://github.com/TheBund1st/wusong/wiki/%E7%BB%93%E8%B4%A6)
     * [下单](https://github.com/TheBund1st/wusong/wiki/%E4%B8%8B%E5%8D%95)   
     * [付款](https://github.com/TheBund1st/wusong/wiki/%E4%BB%98%E6%AC%BE)
     * [确认成单](https://github.com/TheBund1st/wusong/wiki/%E7%A1%AE%E8%AE%A4%E6%88%90%E5%8D%95)
